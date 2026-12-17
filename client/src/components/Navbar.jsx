@@ -1,7 +1,7 @@
 import React from 'react'
 import { assets, menuLinks } from '../assets/assets'
 import {Link} from 'react-router-dom'
-
+ 
 const Navbar = () => {
  
     const location=useLocation();
