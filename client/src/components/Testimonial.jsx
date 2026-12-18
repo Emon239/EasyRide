@@ -8,7 +8,7 @@ const Testimonial = () => {
     const testimonials = [
         {
             name: "Emon Shah",
-            location: "Dhaka, Bangladesh",
+            location: "Boda, Panchagarh",
             image: assets.testimonial_image_1,
             testimonial: "Exceptional service and attention to detail. Everything was handled professionally and efficiently from start to finish. Highly recommended!"
         },
