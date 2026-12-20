@@ -1,6 +1,6 @@
 import React from 'react'
 
-const ManageBikes = () => {
+const ManageCars = () => {
   return (
     <div>
       
@@ -8,4 +8,4 @@ const ManageBikes = () => {
   )
 }
 
-export default ManageBikes
+export default ManageCars
